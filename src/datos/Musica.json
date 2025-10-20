@@ -1,0 +1,55 @@
+{
+  "artistas": [
+    {
+      "nombre": "Cosculluela",
+      "tipo": "Solista",
+      "pais": "Puerto Rico",
+      "canciones": [
+        {
+          "titulo": "Si Tú No Estás",
+          "duracion": "4:05",
+          "año": 2013,
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "Te Deseo el Mal",
+          "duracion": "3:56",
+          "año": 2014,
+          "genero": "Rap"
+        }
+      ]
+    },
+    {
+      "nombre": "Ñengo Flow",
+      "tipo": "Solista",
+      "pais": "Puerto Rico",
+      "canciones": [
+        {
+          "titulo": "En Mi Cama ft. Randy",
+          "duracion": "3:42",
+          "año": 2012,
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "Victimas",
+          "duracion": "4:00",
+          "año": 2015,
+          "genero": "Trap"
+        }
+      ]
+    },
+    {
+      "nombre": "Rene Wise",
+      "tipo": "DJ / Productor",
+      "pais": "Reino Unido",
+      "canciones": [
+        {
+          "titulo": "Raptor",
+          "duracion": "6:03",
+          "año": 2020,
+          "genero": "Techno"
+        }
+      ]
+    }
+  ]
+}
